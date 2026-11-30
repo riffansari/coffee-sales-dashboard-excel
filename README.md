@@ -44,9 +44,7 @@ Retail teams often hold sales data in separate tables (transactions in one place
 | Who are the most valuable customers? | Top 5 Customers | Target key accounts with offers and retention efforts |
 | Are loyalty-card members worth more? | Loyalty Card slicer | Evaluate and refine the loyalty programme |
 
-### Sample insights from the data
-
-These figures come straight from the workbook and can be reproduced with the dashboard's filters.
+### Insights from the data
 
 | Area | Finding |
 |---|---|
@@ -63,17 +61,7 @@ These figures come straight from the workbook and can be reproduced with the das
 
 ---
 
-## 🧱 Data Model & Workflow
-
-```mermaid
-flowchart LR
-    A["customers<br/>1,000 rows"] --> D
-    B["products<br/>48 rows"] --> D
-    C["orders<br/>1,000 rows"] --> D["Enriched OrdersTable<br/>XLOOKUP · INDEX-MATCH · IF"]
-    D --> E["3 PivotTables"]
-    E --> F["PivotCharts"]
-    F --> G["Dashboard<br/>Slicers + Timeline"]
-```
+## 🧱 Data  Workflow
 
 1. **Import & prepare** the raw CSV data into three worksheets (`orders`, `customers`, `products`), apply date and number formatting, and check for duplicates (none found in the orders data).
 2. **Enrich the orders table** by pulling customer and product attributes in with lookup formulas, then calculate `Sales` for each line.
@@ -145,7 +133,7 @@ The `orders` sheet brings the three tables together. Formulas below are shown as
 
 ## 🚀 Getting Started
 
-1. Download **`Coffee Sales Portfolio Project.xlsx`** from this repository.
+1. Download **`Coffee Sales Project.xlsx`** from this repository.
 2. Open it in **Microsoft Excel 2021 or Microsoft 365** (the workbook uses `XLOOKUP`, which older versions do not support). The desktop app is recommended for full slicer and timeline support.
 3. Enable editing, then go to the **Dashboard** sheet and use the timeline and slicers to explore the data.
 4. To work from source data, open **`Coffee Sales Raw Data.xlsx`**. After changing data, use **Data → Refresh All** to update the PivotTables and charts.
@@ -158,7 +146,7 @@ The `orders` sheet brings the three tables together. Formulas below are shown as
 
 ```
 coffee-sales-dashboard-excel/
-├── Coffee Sales Portfolio Project.xlsx   # Final workbook: data model, PivotTables, dashboard
+├── Coffee Sales Project.xlsx   # Final workbook: data model, PivotTables, dashboard
 ├── Coffee Sales Raw Data.xlsx            # Original unprocessed data
 ├── images/
 │   └── dashboard-preview.png             # Dashboard screenshot used in this README
