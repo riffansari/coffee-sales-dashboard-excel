@@ -1,4 +1,4 @@
-# Coffee Sales Dashboard (Excel)
+# Coffee Sales Dashboard - Excel
 
 An interactive sales analytics dashboard built entirely in Microsoft Excel. It combines three related data tables (orders, customers, products) into a single analysis model and turns roughly four years of transactions into a self-service reporting tool for revenue, product, customer and market performance.
 
