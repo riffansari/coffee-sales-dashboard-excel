@@ -146,10 +146,10 @@ The `orders` sheet brings the three tables together. Formulas below are shown as
 
 ```
 coffee-sales-dashboard-excel/
-├── Coffee Sales Project.xlsx   # Final workbook: data model, PivotTables, dashboard
-├── Coffee Sales Raw Data.xlsx            # Original unprocessed data
+├── coffee-sales-analysis.xlsx                 # Final workbook: data model, PivotTables, dashboard
+├── raw-data.xlsx                              # Original unprocessed data
 ├── images/
-│   └── dashboard-preview.png             # Dashboard screenshot used in this README
+│   └── coffee-sales-dashboard.png             # Dashboard screenshot used in this README
 └── README.md
 ```
 
